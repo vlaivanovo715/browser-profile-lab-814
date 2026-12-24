@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vlaivanovo715.github.io/browser-profile-lab-814/sitemap.xml
